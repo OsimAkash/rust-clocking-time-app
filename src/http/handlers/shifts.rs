@@ -1,5 +1,4 @@
 use laravel::inertia::{self, Page, props};
-use laravel::prelude::*;
 use laravel::time::Dates;
 
 use crate::models::Shift;

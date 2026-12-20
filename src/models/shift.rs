@@ -1,5 +1,5 @@
 use laravel::model::model;
-use laravel::time::Timestamp;
+use laravel::time::{Dates, Timestamp};
 
 #[model]
 pub struct Shift {
