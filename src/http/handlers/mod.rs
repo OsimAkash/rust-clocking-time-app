@@ -1,4 +1,13 @@
+pub mod activity_logs;
+pub mod auth;
 pub mod clock_ins;
 pub mod clock_outs;
+pub mod clock_pauses;
+pub mod clock_resumes;
+pub mod notifications;
+pub mod projects;
+pub mod reports;
 pub mod shifts;
+pub mod tasks;
+pub mod timesheets;
 pub mod welcome;
