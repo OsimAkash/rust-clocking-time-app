@@ -24,12 +24,15 @@ export default function Index({ logs }: { logs: ActivityLog[] }) {
                         <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">
                             A recent record of actions in CLOCKWISE.
                         </p>
-                    </header>  
+                    </header>
                     <nav className="mt-5 flex flex-wrap gap-2 text-sm">
                         <Link href="/projects" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
                             Projects
                         </Link>
-                        <Link href="/timesheets" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
+                        <Link
+                            href="/timesheets"
+                            className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900"
+                        >
                             Timesheets
                         </Link>
                         <Link href="/reports" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">

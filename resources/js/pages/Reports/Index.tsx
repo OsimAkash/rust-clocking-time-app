@@ -85,7 +85,10 @@ export default function Index({ entries, total_seconds, billable_seconds }: Prop
                             >
                                 Notifications
                             </Link>
-                            <Link href="/activity" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
+                            <Link
+                                href="/activity"
+                                className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900"
+                            >
                                 Activity
                             </Link>
                         </nav>
