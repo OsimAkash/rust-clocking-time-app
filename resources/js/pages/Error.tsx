@@ -6,7 +6,7 @@ interface Props {
 }
 
 export default function Error({ error }: Props) {
-    return ( 
+    return (
         <>
             <div className="flex min-h-screen items-center justify-center bg-white px-6 text-[#1b1b18]">
                 <main className="flex items-center gap-4 text-[#706f6c]">

@@ -74,7 +74,10 @@ export default function Index({ timesheets, unsubmitted_entries, can_review }: P
                             >
                                 Notifications
                             </Link>
-                            <Link href="/activity" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
+                            <Link
+                                href="/activity"
+                                className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900"
+                            >
                                 Activity
                             </Link>
                         </nav>

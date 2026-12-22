@@ -27,7 +27,10 @@ export default function Index({ notifications }: { notifications: Notification[]
                         <Link href="/projects" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
                             Projects
                         </Link>
-                        <Link href="/timesheets" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
+                        <Link
+                            href="/timesheets"
+                            className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900"
+                        >
                             Timesheets
                         </Link>
                         <Link href="/reports" className="rounded-lg px-3 py-2 hover:bg-white dark:hover:bg-slate-900">
